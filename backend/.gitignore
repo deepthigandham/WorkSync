@@ -1,0 +1,8 @@
+target/
+.settings/
+.classpath
+.project
+HELP.md
+*.class
+*.log
+.env
